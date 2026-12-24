@@ -1,0 +1,67 @@
+﻿<!--/***************************************************************
+* Name         : FinalProject
+* Author       : Dakota Foreman
+* Created      : 4/10/2026
+* Course       : CIS 169 - C#
+* Version      : 1.0
+* OS           : Windows 11
+* IDE          : Visual Studio 2026 Community
+* Copyright    : This is my own original work based on
+*                      specifications issued by our instructor
+* Description  : Main page code that constructs the form needed for the WeeklySalary function
+*                      Input :  Form Inputs
+*                      Output: FinalMessage string
+* Academic Honesty: I attest that this is my original work.
+* I have not used unauthorized source code, either modified or
+* unmodified. I have not given other fellow student(s) access
+* to my program.
+* I have not used AI for this project.
+***************************************************************/
+/** Problem Description:
+ *
+ * Employers need a website to calculate student worker pays. They also need the website to find any errors in the payments so they can fix them.
+ *
+**/-->
+
+@model StudentWorkerModel;
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Student Worker Calculator</title>
+</head>
+<body>
+    <h1>Student Worker Calculator</h1>
+
+    <form asp-action="Index" method="post"> <!-- Form thats used to gather the info for the variables -->
+        <div asp-validation-summary="All"></div> <!-- Shows error messages at the top of the form -->
+        <div>
+            <label asp-for="Name">Name</label> <!-- Name input that matches with the variable (Name) -->
+            <input asp-for="Name" />
+        </div>
+        <div>
+            <label asp-for="ID">Student ID</label>
+            <input asp-for="ID" />
+        </div>
+        <div>
+            <label asp-for="HourlyPay">Hourly Pay</label>
+            <input asp-for="HourlyPay" />
+        </div>
+        <div>
+            <label asp-for="HoursWorked">HoursWorked</label>
+            <input asp-for="HoursWorked" />
+        </div>
+        <div>
+            <label>Weekly Salary</label> <!-- ViewBag.FinalMessage used to output what WeeklySalary() returns -->
+        <input value="@ViewBag.FinalMessage" readonly />
+        </div>
+        <button type="submit">Calculate Weekly Pay</button> <!-- Submit button that runs the HttpPost function -->
+        <a asp-action="Index">Clear</a> <!-- Clear button that clears the page -->
+    </form>
+</body>
+</html>
