@@ -1,0 +1,71 @@
+/* I added the a:hover rule in order to make the link stand out when hovered over 
+    I also added the flex display with the direction of row for the games class in order to have each title show up in rows */
+
+* {
+    padding: 5px;
+}
+
+body {
+    background-color: grey;
+    font-family: times new roman, arial, helvetica, sans-serif;
+}
+
+nav {
+    border-top: 3px solid black;
+    border-bottom: 3px solid black;
+    background-color: darkgray;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: yellow;
+}
+
+p {
+    text-indent: 20px;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+h1 {
+    color: white;
+}
+
+.info {
+    font-size: 20px;
+    padding: 10px;
+}
+
+.games {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: 3px solid black;
+    padding: 10px;
+}
+
+.game {
+    border: 1px solid black;
+    padding: 10px;
+    margin-right: 20px;
+}
+
+#form {
+    padding: 10px;
+}
+
+.footer {
+    border-top: 3px black solid;
+    font-style: italic;
+    font-size: 14px;
+}
